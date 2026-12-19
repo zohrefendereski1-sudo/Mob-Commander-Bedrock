@@ -1,0 +1,25 @@
+name: Build Mob Commander Add-on
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package add-on
+        run: |
+          mkdir -p dist/package
+          cp -R behavior_pack dist/package/
+          cp -R resource_pack dist/package/
+          cd dist/package
+          zip -qr ../MobCommander.mcaddon behavior_pack resource_pack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MobCommander-mcaddon
+          path: dist/MobCommander.mcaddon
+          if-no-files-found: error
+          retention-days: 30
