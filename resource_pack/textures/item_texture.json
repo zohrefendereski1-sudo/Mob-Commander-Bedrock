@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "Mob Commander",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "mob_selector": {
+      "textures": "textures/items/blaze_rod"
+    },
+    "battle_wand": {
+      "textures": "textures/items/stick"
+    },
+    "equipment_wand": {
+      "textures": "textures/items/diamond"
+    }
+  }
+}
