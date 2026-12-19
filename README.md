@@ -13,7 +13,10 @@
 1. از بخش **Actions** آخرین اجرای موفق workflow را باز کنید.
 2. فایل `MobCommander.mcaddon` را از بخش Artifacts دریافت کنید.
 3. فایل را با Minecraft Bedrock باز و دو پک را فعال کنید.
-4. آیتم‌های افزونه را در دست بگیرید و روی موجودات ضربه بزنید.
+4. با دستورهای زیر آیتم‌ها را بگیرید و روی موجودات ضربه بزنید:
+   - `/give @s mobcommander:mob_selector`
+   - `/give @s mobcommander:battle_wand`
+   - `/give @s mobcommander:equipment_wand`
 
 ## سازگاری
 هدف پروژه Minecraft Bedrock **26.70** است؛ هنوز روی کلاینت واقعی بازی آزمایش نشده است.
