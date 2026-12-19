@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mob Commander RP",
+    "description": "Resources for Mob Commander.",
+    "uuid": "1e2d7d44-8e73-4e16-a4cf-8e0a6fb4e004",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1e2d7d44-8e73-4e16-a4cf-8e0a6fb4e005",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": []
+}
